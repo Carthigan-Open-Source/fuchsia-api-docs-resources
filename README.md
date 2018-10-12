@@ -1,5 +1,4 @@
-Fuchsia Open Source Template Repository
-=======================================
+# API docs resources
 
-This repository is a template that we will use when creating new open source
-repositories for Fuchsia.
+Contains the static resources necessary to generate API documentation, to be
+accessed when generating the website.
